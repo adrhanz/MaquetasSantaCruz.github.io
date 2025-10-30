@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../static/../static/style.css">
+    <script src="../static/app.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <title>Maquetas SC</title>
+</head>
+<body>
+<!-- Boton flotante -->
+ <div class="whatsapp-float" onclick="openWhatsApp()">
+        <i class="bi bi-whatsapp"></i>
+      <span class="tooltip">WhatsApp</span>
+    </div>
+  <!-- Header -->
+  <header class="header">
+    <div class="logo">Maquetas<span>SC</span></div>
+      <nav class="nav">
+      <a href="index.html">Inicio</a>
+      <a href="#sobre-nosotros">Nosotros</a>
+      <a href="javascript:openWhatsApp()">Contacto</a>
+      </nav>
+  </header>
+
+  <!-- Hero Section -->
+<section class="hero">
+  <div class="hero-slider">
+    <img src="imagenes/fondo.jpg" class="slide active" alt="Casa moderna 1">
+    <img src="maqueta1.jpg" class="slide" alt="Casa moderna 2">
+    <img src="maqueta2.jpg" class="slide" alt="Casa moderna 3">
+  </div>
+
+  <div class="hero-text">
+    <h1>Bienvenidos a :</h1>
+    <h1>Maquetas Santa Cruz</h1>
+    <h4>Especialistas en la creación de maquetas, accesorios y dioramas, detallados y personalizados, transformamos ideas en realidades tangibles.</h4>
+    <a href="#" class="btn">Cotisar</a>
+  </div>
+</section>
+  <script>src="script.js" </script>
+  </body>
+
+  <!-- Services -->
+<section class="proyectos">
+  <div class="cards-container">
+    <div class="card">
+      <h3>Accesorios</h3>
+      <p>Mobilario, Ambientacion, Vegetacion.</p>
+      <a href="accesorios.html">Más →</a>
+    </div>
+
+    <div class="card">
+      <h3>Maquetas escolares</h3>
+      <p>Dioramas, Paneles y Biologia.</p>
+      <a href="maquetas escolares.html">Más →</a>
+    </div>
+
+    <div class="card">
+      <h3>Maquetas Profecionales</h3>
+      <p>Proyectos, Tesis y Ingenieria.</p>
+      <a href="tesis.html">Más →</a>
+    </div>
+  </div>
+</section>
+
+ <!-- Works -->
+<section class="works">
+  <h2 class="works-title">Nuestros Proyectos</h2>
+
+  <!-- Swiper -->
+  <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+
+      <!-- Slide 1 -->
+      <div class="swiper-slide">
+        <img src="imagenes/maqueta1.jpg" alt="Casa moderna 1">
+        <div class="slide-info">
+          <h3>Beam House</h3>
+          <p>Precio: $127,000</p>
+          
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="swiper-slide">
+        <img src="imagenes/maqueta2.jpg" alt="Casa moderna 2">
+        <div class="slide-info">
+          <h3>Wooden Villa</h3>
+          <p>Precio: $156,000</p>
+          
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="swiper-slide">
+        <img src="imagenes/maqueta3.jpg" alt="Casa moderna 3">
+        <div class="slide-info">
+          <h3>Luxury Cabin</h3>
+          <p>Precio: $189,000</p>
+          
+        </div>
+      </div>
+
+      <!-- Slide 4 -->
+      <div class="swiper-slide">
+        <img src="imagenes/maqueta4.jpg" alt="Casa moderna 4">
+        <div class="slide-info">
+          <h3>Modern Loft</h3>
+          <p>Precio: $210,000</p>
+          
+        </div>
+      </div>
+
+    <!-- Flechas -->
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+
+    <!-- Paginación -->
+    <div class="swiper-pagination"></div>
+  </div>
+</section>
+
+ <!-- About -->
+ <section class="sobre-nosotros" id="sobre-nosotros">
+  <div class="contenido-texto">
+    <h2>Sobre nosotros</h2>
+    <p>
+      Somos un taller de arquitectura ubicados en Santa Cruz de la Sierra-Bolivia. Contamos con una experiencia de 22 años que nos formo para entregar trabajos de primera calidad la cual ya nos solicitan en todos los departamento de Bolivia de la misma forma distribuimos accesorios a librerias y universidades.
+    </p>
+    <P>
+      Cada trabajo es un reto para nosotros y lo realizamos con toda la pasion que nos otorga nuestra profecion
+    </P>
+  </div>
+
+  <div class="contenido-imagen">
+    <img src="imagenes/maqueta3.jpg" alt="Imagen sobre nosotros">
+  </div>
+</section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-info">
+      <h3>Maquetas SC</h3>
+      <p>Santa Cruz, Bolivia</p>
+      <p>+591 70028700</p>
+      <p>erlandavidcd@gmail.com</p>
+    </div>
+
+
+
+    <div class="footer-contact">
+      <h4>¿Tienes un proyecto?</h4>
+      <p>Envíanos un mensaje y te responderemos lo mas pronto posible.</p>
+    </div>
+  </footer>
+
+  <div class="copy">
+    © 2025 MaquetasSC.
+  </div>
+
+
+ <!-- Swiper JS (desde CDN) -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script>
+  var swiper = new Swiper(".mySwiper", {
+    effect: "coverflow",
+    grabCursor: true,
+    centeredSlides: true,
+    slidesPerView: "auto",
+    coverflowEffect: {
+      rotate: 0,
+      stretch: 0,
+      depth: 200,
+      modifier: 1,
+      slideShadows: false,
+    },
+    autoplay: {
+      delay: 2500,
+      disableOnInteraction: false,
+    },
+    loop: true,
+    pagination: {
+      el: ".swiper-pagination",
+      clickable: true,
+    },
+    navigation: {
+      nextEl: ".swiper-button-next",
+      prevEl: ".swiper-button-prev",
+    },
+  });
+</script>
+<!--Boton flotante-->
+<script>
+  function openWhatsApp() {
+    let phone = "59170028700";
+    let message = "!Hola quiero mas informacion¡";
+    let url = `https://wa.me/${phone}?text=¡Hola! Quiero mas informacion.`;
+    window.open(url, " _blanck")
+  }
+</script>
+</body>
+</html>
